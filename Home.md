@@ -1,2 +1,2 @@
 # Temporal Adventures
-Temporal Adventures, the online store where the past becomes your present! Embark on extraordinary journeys through time and step into the realm of imagination with our Alternate Stories section where the community posts funny and creative alternate stories to past events.
+Temporal Adventures, the online store where the past becomes your present! Embark on extraordinary journeys through time and step into the realm of imagination with our alternate stories section where the community posts funny and creative alternate stories to past events.
