@@ -1,5 +1,16 @@
 # GitHub repository rules
-
+- Do not directly modify the main branch.
+- Branches should be named following this guidelines:
+  - `feature/{feature-name}`: For adding new features.
+  - `bugfix/{short-description}`: For fixing bugs.
+  - The description must be in kebab-case e.g. `feature/create-cart`
+- Commits should follow this guidelines:
+  - `fix {description}`: When fixing any bugs.
+  - `add {description}`: When creating new functionalities.
+  - `refactor {description}`: When enhancing or restructuring existing code.
+  - Remember everything must be in lowercase.
+- All pull requests will be reviewed by the architect.
+- All tasks will be assigned in the project linked to this repository.
 
 # General rules
 - Use descriptive and meaningful names for all variables.
@@ -34,7 +45,7 @@ public function setTitle(string $title): void {}
 - All views must be made from blade.
 - Never open and close PHP tags.
 - Do not use style tags.
-- All the text must be in Lang. there will be 2 directories one for english `en` and one for spanish `es`. For each there will be 2 files one for all user related views text `app.php` and one for all administrator related views `admin.php`.
+- All the text must be in Lang. There will be 2 directories one for english `en` and one for spanish `es`. For each there will be 2 files one for all user related views text `app.php` and one for all administrator related views `admin.php`.
 - To access attributes of an object use the getters e.g. `$order->getTotal()`.
 
 # Routes rules
@@ -42,5 +53,5 @@ public function setTitle(string $title): void {}
 - All routes must follow this convention `Route::get('/', 'App\Http\Controllers\HomeController@index')->name('home.index');`.
 
 # Interfaces rules
-- Interface names mmust me in PascalCase e.g. `interface ImageStorage`.
+- Interface names must be in PascalCase e.g. `interface ImageStorage`.
 
