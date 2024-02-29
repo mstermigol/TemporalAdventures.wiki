@@ -1,3 +1,15 @@
+# GitHub repository rules
+
+
+# General rules
+- Use descriptive and meaningful names for all variables.
+- Directory names must be in lowercase e.g. `views`.
+- All variables will be in camelCase e.g. `viewData`.
+- All methods must have a return type and each parameter (if there is any) must have its type too. Also they must be in camelCase e.g. 
+```php 
+public function setTitle(string $title): void {} 
+```
+- There will be 2 different CSS files one for all user related views `app.css` and another for all admin related views `admin.css`.
 # Controllers rules
 - Never do an echo.
 - The name of the controllers will be in PascalCase e.g. `HomeController.php`.
@@ -22,9 +34,13 @@
 - All views must be made from blade.
 - Never open and close PHP tags.
 - Do not use style tags.
-- Text must be in Lang.
+- All the text must be in Lang. there will be 2 directories one for english `en` and one for spanish `es`. For each there will be 2 files one for all user related views text `app.php` and one for all administrator related views `admin.php`.
 - To access attributes of an object use the getters e.g. `$order->getTotal()`.
 
 # Routes rules
 - All routes must be associated with a controller.
 - All routes must follow this convention `Route::get('/', 'App\Http\Controllers\HomeController@index')->name('home.index');`.
+
+# Interfaces rules
+- Interface names mmust me in PascalCase e.g. `interface ImageStorage`.
+
