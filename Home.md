@@ -5,3 +5,4 @@ Temporal Adventures, the online store where the past becomes your present! Embar
 - [Interesting functionalities](https://github.com/mstermigol/TemporalAdventures/wiki/Interesting-functionalities)
 - [Programming rules](https://github.com/mstermigol/TemporalAdventures/wiki/Programming-rules)
 - [Programming style](https://github.com/mstermigol/TemporalAdventures/wiki/Programming-style)
+- [Screenshots](https://github.com/mstermigol/TemporalAdventures/wiki/Screenshots)
