@@ -16,7 +16,7 @@ The implementation is in this lines:
 
 The implementation is in this lines:
 
-# Interesting
+# Interesting functionality 4
 ## Search travels and community posts by name
 This functionality allows users to directly search for specific travels and community posts by their names. It offers a convenient way for users to quickly locate specific content they're interested in without having to browse through extensive lists or categories.
 
