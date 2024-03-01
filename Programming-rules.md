@@ -10,7 +10,7 @@
   - `refactor {description}`: When enhancing or restructuring existing code.
   - Remember everything must be in lowercase.
 - All pull requests will be reviewed by the architect.
-- All tasks will be assigned in the project linked to this repository.
+- All tasks will be assigned in the project linked to this repository as issues.
 
 # General rules
 - Use descriptive and meaningful names for all variables.
