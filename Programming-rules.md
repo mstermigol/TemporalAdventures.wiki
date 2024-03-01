@@ -21,6 +21,7 @@
 public function setTitle(string $title): void {} 
 ```
 - There will be 2 different CSS files one for all user related views `app.css` and another for all admin related views `admin.css`.
+- This project's CSS will utilize Bootstrap framework for styling components and layout.
 - At  the top of each file there must be a comment that shows the author/s of the file:
 ```php
 /*
