@@ -21,6 +21,19 @@
 public function setTitle(string $title): void {} 
 ```
 - There will be 2 different CSS files one for all user related views `app.css` and another for all admin related views `admin.css`.
+- At  the top of each file there must be a comment that shows the author/s of the file:
+```php
+/*
+Author: Miguel Jaramillo
+*/
+```
+or
+```php
+/*
+Authors: Miguel Jaramillo and Sergio Cordoba
+*/
+```
+
 # Controllers rules
 - Never do an echo.
 - The name of the controllers will be in PascalCase e.g. `HomeController.php`.
