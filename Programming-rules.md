@@ -3,6 +3,8 @@
 - Branches should be named following this guidelines:
   - `feature/{feature-name}`: For adding new features.
   - `bugfix/{short-description}`: For fixing bugs.
+  - `task/{short-description}`: For tasks on an issue.
+  - Each task in an issue will be converted to a separate issue with its own branch (optional).
   - The description must be in kebab-case e.g. `feature/create-cart`
 - Commits should follow this guidelines:
   - `fix {description}`: When fixing any bugs.
