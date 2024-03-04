@@ -12,6 +12,7 @@
   - `refactor {description}`: When enhancing or restructuring existing code.
   - Remember everything must be in lowercase.
 - All pull requests will be reviewed by the architect.
+- All pull request must have as reviewer the architect.
 - All tasks will be assigned in the project linked to this repository as issues.
 
 # General rules
@@ -69,5 +70,23 @@ Authors: Miguel Jaramillo and Sergio Cordoba
 - All routes must follow this convention `Route::get('/', 'App\Http\Controllers\HomeController@index')->name('home.index');`.
 
 # Interfaces rules
-- Interface names must be in PascalCase e.g. `interface ImageStorage`.
+- Interface names will be in PascalCase e.g. `interface ImageStorage`.
 
+# Lang
+- All the keys will be in english.
+- Example of the lang file:
+```php
+return [
+    'destinations' => [
+        'past' => 'Pasado',
+        'present' => 'Presente',
+        'future' => 'Futuro',
+    ],
+    'dates' => [
+        'today' => 'Hoy',
+        'yesterday' => 'Ayer',
+        'tomorrow' => 'Mañana',
+    ],
+];
+```
+- Keys will be in snake_case `arrival_date`.
