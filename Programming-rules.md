@@ -52,9 +52,12 @@ Authors: Miguel Jaramillo and Sergio Cordoba
      * $this->attributes['id'] - int - contains the order primary key (id)
      * $this->attributes['date'] - date - contains the order date
      * $this->attributes['total'] - int - contains the order total price
+     * $this->attributes['created_at'] - string - contains the date of toy creation
+     * $this->attributes['updated_at'] - string - contains when the toy was updated
      */
 ```
-- Do not use setter for the id attribute.
+- Do not use setter for the `id` attribute.
+- Create getters for the `created_at` and `updated_at` attributes. 
 
 # Views rules
 - All user views must extend from `layout.app`.
