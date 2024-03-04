@@ -12,6 +12,7 @@
   - `refactor {description}`: When enhancing or restructuring existing code.
   - Remember everything must be in lowercase.
 - Each issue will have a branch linked.
+- All issues should have the first letter in capital letter e.g. `Project structure`.
 - All issues must be closed by creating a pull request and linking the issue. **Do not** close the issue manually.
 - All pull requests will be reviewed by the architect.
 - All pull request must have as reviewer the architect.
