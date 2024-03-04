@@ -56,8 +56,8 @@ Authors: Miguel Jaramillo and Sergio Cordoba
      * $this->attributes['id'] - int - contains the order primary key (id)
      * $this->attributes['date'] - date - contains the order date
      * $this->attributes['total'] - int - contains the order total price
-     * $this->attributes['created_at'] - string - contains the date of toy creation
-     * $this->attributes['updated_at'] - string - contains when the toy was updated
+     * $this->attributes['created_at'] - string - contains the date of order creation
+     * $this->attributes['updated_at'] - string - contains when the order was updated
      */
 ```
 - Do not use setter for the `id` attribute.
