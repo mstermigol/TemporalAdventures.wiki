@@ -1,5 +1,6 @@
 # GitHub repository rules
 - Do not directly modify the main branch.
+- Remember to always to execute `git pull` before starting to work.
 - Branches should be named following this guidelines:
   - `feature/{feature-name}`: For adding new features.
   - `bugfix/{short-description}`: For fixing bugs.
