@@ -61,6 +61,7 @@ Authors: Miguel Jaramillo and Sergio Cordoba
      * $this->attributes['updated_at'] - string - contains when the order was updated
      */
 ```
+- All attributes will be in snake_case e.g. `is_staff`.
 - Do not use setter for the `id` attribute.
 - Create getters for the `created_at` and `updated_at` attributes. 
 
