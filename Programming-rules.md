@@ -22,7 +22,6 @@
 
 # General rules
 - Use descriptive and meaningful names for all variables.
-- Directory names must be in lowercase e.g. `views`.
 - All variables will be in camelCase e.g. `viewData`.
 - All methods must have a return type and each parameter (if there is any) must have its type too. Also they must be in camelCase e.g. 
 ```php 
