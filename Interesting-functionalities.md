@@ -12,12 +12,12 @@ The implementation is in this lines:
 
 # Interesting functionality 3
 ## Filter travels and community posts by category
- This feature enables users to refine their search results by specifying particular categories relevant to their interests. It helps users narrow down their options that align with their preferences or needs, enhancing their browsing experience.
+This feature enables users to refine their search results by specifying particular categories relevant to their interests. It helps users narrow down their options that align with their preferences or needs, enhancing their browsing experience.
 
 The implementation is in this lines:
 
 # Interesting functionality 4
-## Search travels and community posts by name
-This functionality allows users to directly search for specific travels and community posts by their names. It offers a convenient way for users to quickly locate specific content they're interested in without having to browse through extensive lists or categories.
+## Generate PDF for Orders
+This functionality enables users to generate PDF documents summarizing their orders. Whether it's for personal records, sharing with colleagues, or printing for offline reference, this feature streamlines the process of converting digital order information into a printable format.
 
 The implementation is in this lines:
