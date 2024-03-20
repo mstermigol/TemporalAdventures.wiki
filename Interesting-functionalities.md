@@ -11,8 +11,8 @@ This functionality showcases the three highest-rated community posts. It allows 
 The implementation is in this lines:
 
 # Interesting functionality 3
-## Filter travels and community posts by category
-This feature enables users to refine their search results by specifying particular categories relevant to their interests. It helps users narrow down their options that align with their preferences or needs, enhancing their browsing experience.
+## Choose a random travel
+This functionality adds an element of surprise and adventure to the travel planning experience by allowing users to randomly select a travel destination from a curated list. Users can simply click a button to generate a random travel suggestion, offering an opportunity to explore new places and experiences they may not have considered otherwise.
 
 The implementation is in this lines:
 
