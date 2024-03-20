@@ -22,5 +22,7 @@ This functionality enables users to generate PDF documents summarizing their ord
 
 The implementation is in this lines:
 
-- File `OrderController.php` from line 19 to 48: there we have two functions. `DownloadPDF` which takes the order id as parameter to generate and download the specified PDF. `generatePDF` which takes as parameters the view where the PDF is going to be rendered and the data that is required in the PDF file.
+- File `OrderController.php` from line 19 to 48: there we have two functions. 
+- `downloadPDF` which takes the order id as parameter to generate and download the specified PDF. 
+- `generatePDF` which takes as parameters the view where the PDF is going to be rendered and the data that is required in the PDF file.
 - File `orders.blade.php` in line 36: we are using a button to reference the `order.download` function.
