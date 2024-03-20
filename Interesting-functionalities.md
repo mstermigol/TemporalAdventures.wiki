@@ -26,5 +26,5 @@ File `OrderController.php` from **_line 19 to 48:_** there we have two functions
 - `downloadPDF` which takes the order id as parameter to generate and download the specified PDF. 
 - `generatePDF` which takes as parameters the view where the PDF is going to be rendered and the data that is required in the PDF file. <br>
 
-File `orders.blade.php` in **_line 36::** <br>
+File `orders.blade.php` in **_line 36:_** <br>
 - We are using a button to reference the `order.download` function.
