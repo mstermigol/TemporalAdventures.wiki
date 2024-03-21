@@ -34,6 +34,13 @@ This functionality adds an element of surprise and adventure to the travel plann
 
 The implementation is in this lines:
 
+- File `TravelController.php` from **_line 37 to 42:_**
+  - `random()` <br>
+
+- View `travel.index` in **_line 31:_**
+  - `<button onclick="location.href='{{ route('travel.random') }}'"
+            class="btn btn-primary">@lang('app.content_travels.random')</button>`
+
 # Interesting functionality 4
 ## Generate PDF for Orders
 This functionality enables users to generate PDF documents summarizing their orders. Whether it's for personal records, sharing with colleagues, or printing for offline reference, this feature streamlines the process of converting digital order information into a printable format.
@@ -41,8 +48,8 @@ This functionality enables users to generate PDF documents summarizing their ord
 The implementation is in this lines:
 
 - File `OrderController.php` from **_line 19 to 48:_** there we have two functions. 
-  - `downloadPDF` which takes the order id as parameter to generate and download the specified PDF. 
-  - `generatePDF` which takes as parameters the view where the PDF is going to be rendered and the data that is required in the PDF file. <br>
+  - `downloadPDF` <br>
+  - `generatePDF` 
 
 - File `orders.blade.php` in **_line 36:_** <br>
   - We are using a button to reference the `order.download` function.
