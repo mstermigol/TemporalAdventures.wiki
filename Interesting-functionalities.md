@@ -4,11 +4,11 @@ This functionality displays the three most popular travels. It provides users wi
 
 The implementation is in this lines:
 
-- `Travel.php` model from line **_185 to 194:_** there we have the top three function.
-  - `getTopThreePopular()` it's a function that returns a collection of items sort by descending value, where we choose the first three of them. <br>
+- `Travel.php` model from line **_185 to 194:_**
+  - `getTopThreePopular()` <br>
   
 - File `TravelController.php` from **_line 15 to 23:_** 
-  - `index()` we return the travel.index view with the result of the `getTopThreePopular()` function called in **_line 20._** <br>
+  - `index()` <br>
 
 - View `travel.index` in **_line 10:_**
   - We use a foreach cycle that shows the top three travels purchased in the `Temporal Adventures` online store.
@@ -18,6 +18,15 @@ The implementation is in this lines:
 This functionality showcases the three highest-rated community posts. It allows users to discover valuable content or discussions that have received positive feedback from other members, indicating their quality or relevance.
 
 The implementation is in this lines:
+
+- File `CommunityPostController.php` in **_line 21 and line 27:_**
+  - `$arrayTopThreePosts = CommunityPost::getTopThreeRated()` <br>
+
+- File `CommunityPost` model from **_line 152 180:_**
+  - `getTopThreeRated()` <br>
+
+- View `communitypost.index` in **_line 21:_**
+  - `@foreach ($viewData["topThree"] as $post)`
 
 # Interesting functionality 3
 ## Choose a random travel
