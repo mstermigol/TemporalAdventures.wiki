@@ -11,3 +11,6 @@ Step into the realm of Temporal Adventures, where the past becomes your playgrou
 
 # Architecture diagram
 
+![diagramaarquitectura drawio](https://github.com/mstermigol/TemporalAdventures/assets/85334763/74b0679d-9895-425e-a85e-bac29c42a7d8)
+
+
