@@ -5,10 +5,10 @@ This functionality displays the three most popular travels. It provides users wi
 The implementation is in this lines:
 
 - `Travel.php` model from line **_185 to 194:_** there we have the top three function.
-  - `getTopThreePopular` it's a function that returns a collection of items sort by descending value, where we choose the first three of them. <br>
+  - `getTopThreePopular()` it's a function that returns a collection of items sort by descending value, where we choose the first three of them. <br>
   
 - File TravelController.php from **_line 15 to 23:_** 
-  - `index()` we return the travel.index view with the result of the `getTopThreePopular` function called in **_line 20._** <br>
+  - `index()` we return the travel.index view with the result of the `getTopThreePopular()` function called in **_line 20._** <br>
 
 - View travel.index in **_line 10:_**
   - We use a foreach cycle that shows the top three travels purchased in the `Temporal Adventures` online store.
