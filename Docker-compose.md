@@ -3,7 +3,7 @@ This guide will walk you through the process of dockerizing a Laravel applicatio
 
 ### Prerequisites
 
-Make sure you have Docker installed on your system. You can download and install them from the official Docker website: [Docker](https://www.docker.com/get-started).
+Make sure you have Docker installed on your system. You can download and install it from the official Docker website: [Docker](https://www.docker.com/get-started).
 
 ### Step 1: Set Up Dockerfile
 Create a `Dockerfile` in the root directory of your Laravel application with the following content:
