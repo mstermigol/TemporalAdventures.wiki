@@ -1,4 +1,4 @@
-## Docker compose guide for Laravel with MySQL
+## Docker compose guide for Laravel with Apache and MySQL
 This guide will walk you through the process of dockerizing a Laravel application using Docker and Docker Compose.
 
 ### Prerequisites
