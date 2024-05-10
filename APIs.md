@@ -16,7 +16,7 @@ This endpoint returns a list all the current travels available.
 - **start_date:** string - The start date of the travel
 - **end_date:** string - The end date of the travel
 
-#### Example
+#### Example response
 
 ```json
 [
