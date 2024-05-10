@@ -6,4 +6,5 @@ Temporal Adventures, the online store where the past becomes your present! Embar
 - [Programming rules](https://github.com/mstermigol/TemporalAdventures/wiki/Programming-rules)
 - [Programming style](https://github.com/mstermigol/TemporalAdventures/wiki/Programming-style)
 - [Docker compose](https://github.com/mstermigol/TemporalAdventures/wiki/Docker-compose)
+- [APIs](https://github.com/mstermigol/TemporalAdventures/wiki/APIs)
 - [Screenshots](https://github.com/mstermigol/TemporalAdventures/wiki/Screenshots)
