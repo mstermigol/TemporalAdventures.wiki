@@ -1,4 +1,4 @@
-## Guide to set up Laravel with Apache and MySQL using Docker compose
+## Guide to set up Laravel 10 with Apache and MySQL using Docker compose
 This guide will walk you through the process of dockerizing a Laravel application using Docker Compose.
 
 ### Prerequisites
@@ -38,7 +38,7 @@ RUN php artisan key:generate \
 ```
 This Dockerfile provides step-by-step instructions for creating a Docker image that encapsulates a Laravel application. It starts with a base image containing PHP 8.2 and Apache, then installs necessary dependencies, copies application files, sets up permissions and configurations, installs Composer dependencies, generates Laravel keys, and configures Apache to serve the application.
 
-### Step2: Create a docker-compose.yml
+### Step 2: Create a docker-compose.yml
 Create a docker-compose.yml file in the root directory of your project with the following content:
 
 ```docker-compose.yml
