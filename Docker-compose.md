@@ -175,7 +175,7 @@ This command will build the Docker images defined in the docker-compose.yml and 
 Wait for a few seconds and you have your application ready to be used :)
 
 ### Bonus: Watchtower container
-You can also add a Watchtower service to your docker-compose.yml file to automatically update your Docker containers when new images are available. Remember, for this to work you need to have your images in docker hub and specify them in the docker-compose.yml. This is the configuration for the Watchtower service that you would add to the docker-compose.yml file:
+You can also add a Watchtower service to your docker-compose.yml file to automatically update your Docker containers when new images are available. **Remember**, for this to work you need to have your images in docker hub and specify them in the docker-compose.yml. This is the configuration for the Watchtower service that you would add to the docker-compose.yml file:
 
 ```Watchtower service
   watchtower:
@@ -188,3 +188,50 @@ You can also add a Watchtower service to your docker-compose.yml file to automat
 ```
 
 `--interval` is the time in seconds that Watchtower will check for new images. In this case, it will check every 10 minutes.
+
+This is how the dockerc-compose.yml file would look like with the Watchtower service added:
+```docker-compose.yml
+services:
+  laravel-apache:
+    image: mstermigol/laravel-apache:latest
+    restart: always
+    depends_on:
+      - mysql
+    ports:
+      - "80:80"
+    entrypoint: sh -c "sleep 30 && php /var/www/html/artisan migrate && apache2-foreground"
+    container_name: laravel-apache
+    volumes:
+      - laravel_images:/var/www/html/storage
+    networks:
+      - internal
+
+  mysql:
+    image: mysql:latest
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: temporaladventures
+    ports:
+      - "3306:3306"
+    container_name: mysql
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - internal
+
+  watchtower:
+    image: containrrr/watchtower
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+      - internal
+    command: --interval 600
+
+networks:
+  internal:
+
+volumes:
+  mysql_data:
+  laravel_images:
+```
