@@ -1,7 +1,7 @@
 # Guide on how to create a GitHub Actions workflow that includes laravel pint, tests and pushing image to Docker Hub
 
 ## Pre-requisites
-1. Follow the sqlite testing database guide [here](https://github.com/mstermigol/TemporalAdventures/wiki/Sqllite-testing-db) to set up a sqlite testing database for your Laravel application.
+1. Follow the sqlite testing database guide [here](https://github.com/mstermigol/TemporalAdventures/wiki/Sqlite-testing-db) to set up a sqlite testing database for your Laravel application.
 1. Create the following secrets in your repository with your Docker Hub credentials and database information:
     - `DB_HOST`: The host of your database.
     - `DB_DATABASE`: The name of your database.
