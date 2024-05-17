@@ -173,3 +173,18 @@ This command will build the Docker images defined in the docker-compose.yml and 
 
 ### Step 5: Enjoy your dockerized Laravel application
 Wait for a few seconds and you have your application ready to be used :)
+
+### Bonus: Watchtower container
+You can also add a Watchtower service to your docker-compose.yml file to automatically update your Docker containers when new images are available. Remember, for this to work you need to have your images in docker hub and specify them in the docker-compose.yml. This is the configuration for the Watchtower service that you would add to the docker-compose.yml file:
+
+```Watchtower service
+  watchtower:
+    image: containrrr/watchtower
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+      - internal
+    command: --interval 600
+```
+
+`--interval` is the time in seconds that Watchtower will check for new images. In this case, it will check every 10 minutes.
