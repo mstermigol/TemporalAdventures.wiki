@@ -112,12 +112,13 @@ jobs:
     - name: Docker Push
       run: docker push [YOUR_DOCKERHUB_REPO]
 ```
+**Note:** Replace `[YOUR_DOCKERHUB_REPO]` with your Docker Hub repository name.
 
-This workflow file will lint your Laravel application, run the tests and push the Docker image to Docker Hub in a chain manner.
+This workflow file will lint your Laravel application, run the tests and push the Docker image to Docker Hub in a chain manner. 
 
 In the `tests` job, you can remove the `php artisan db:seed --database=testing --force` line if you don't have any seeders.
 
-The `build` job will generate the `.env` file with the database information, build the Docker image and push it to Docker Hub. It also asumes you have the dockerfile in the root of your repository.
+The `build` job will generate the `.env` file with the database information, build the Docker image and push it to Docker Hub. It also asumes you have the dockerfile in the root of your repository and that the file is named `Dockerfile`.
 
 ## Step 2: Enjoy your workflow
 Now, every time you push to the `main` branch, the workflow will run and lint your Laravel application, run the tests and push the Docker image to Docker Hub.
