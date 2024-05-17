@@ -117,5 +117,7 @@ This workflow file will lint your Laravel application, run the tests and push th
 
 In the `tests` job, you can remove the `php artisan db:seed --database=testing --force` line if you don't have any seeders.
 
+The `build` job will generate the `.env` file with the database information, build the Docker image and push it to Docker Hub. It also asumes you have the dockerfile in the root of your repository.
+
 ## Step 2: Enjoy your workflow
 Now, every time you push to the `main` branch, the workflow will run and lint your Laravel application, run the tests and push the Docker image to Docker Hub.
