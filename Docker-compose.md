@@ -248,3 +248,5 @@ volumes:
   mysql_data:
   laravel_images:
 ```
+
+Replace `mstermigol/laravel-apache:latest` with your image name and tag.
