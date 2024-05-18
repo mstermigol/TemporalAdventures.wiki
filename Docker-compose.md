@@ -174,6 +174,19 @@ This command will build the Docker images defined in the docker-compose.yml and 
 ### Step 5: Enjoy your dockerized Laravel application
 Wait for a few seconds and you have your application ready to be used :)
 
+### Step 6 (optional): Seed your database
+If you want to seed your database with some initial data, you can run the following command to enter into the laravel container:
+```Bash 
+sudo docker exec -it laravel-apache bash
+```
+Remember, if you used a different container name you should replace `laravel-apache` with the name of your container.
+
+Once you are inside the container, you can run the following command to seed your database:
+```Bash
+php artisan db:seed
+```
+This command will populate your database with the data specified in your seeders.
+
 ### Bonus: Watchtower container
 You can also add a Watchtower service to your docker-compose.yml file to automatically update your Docker containers when new images are available. **Remember**, for this to work you need to have your images in docker hub and specify them in the docker-compose.yml. This is the configuration for the Watchtower service that you would add to the docker-compose.yml file:
 
