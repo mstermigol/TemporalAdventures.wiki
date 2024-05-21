@@ -1,5 +1,9 @@
-![image](https://github.com/mstermigol/TemporalAdventures/assets/85334763/8adb0910-68df-4370-ae86-a8839b8b3131)
+## User section
+![image](https://github.com/mstermigol/TemporalAdventures/assets/85334763/62584560-1bae-4c91-b9f7-53b6a8d23fe5)
+![image](https://github.com/mstermigol/TemporalAdventures/assets/85334763/95ecd090-6012-45c8-b020-b885a01954eb)
 
-![image](https://github.com/mstermigol/TemporalAdventures/assets/85334763/741077e2-8f89-407e-945a-db591d322a01)
+## Admin section
+![image](https://github.com/mstermigol/TemporalAdventures/assets/85334763/cc2cf542-ff65-40f2-ad80-4021635b803c)
+![image](https://github.com/mstermigol/TemporalAdventures/assets/85334763/18c14c7e-2f04-4ae3-9b7c-b37c9f79aa82)
 
-![image](https://github.com/mstermigol/TemporalAdventures/assets/85334763/a39155ce-74cc-4e50-9afe-b4130cf65924)
+
