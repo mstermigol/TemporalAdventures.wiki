@@ -1,0 +1,2 @@
+- **[Programming rules](https://github.com/mstermigol/TemporalAdventures/wiki/Programming-rules)**
+- **[Programming style](https://github.com/mstermigol/TemporalAdventures/wiki/Programming-style)**
