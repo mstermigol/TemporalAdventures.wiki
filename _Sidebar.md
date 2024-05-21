@@ -2,7 +2,7 @@
     - **[Screenshots](https://github.com/mstermigol/TemporalAdventures/wiki/Screenshots)**
     - **[Documentation](https://github.com/mstermigol/TemporalAdventures/wiki/Documentation)**
     - **[Interesting functionalities](https://github.com/mstermigol/TemporalAdventures/wiki/Interesting-functionalities)**
-- **[Github and proyect rules](https://github.com/mstermigol/TemporalAdventures/wiki/Github-proyect-rules)**
+- **[Github and proyect rules](https://github.com/mstermigol/TemporalAdventures/wiki/Github-project-rules)**
     - **[Programming rules](https://github.com/mstermigol/TemporalAdventures/wiki/Programming-rules)**
     - **[Programming style](https://github.com/mstermigol/TemporalAdventures/wiki/Programming-style)**
 - **[Guides](https://github.com/mstermigol/TemporalAdventures/wiki/Guides)**
