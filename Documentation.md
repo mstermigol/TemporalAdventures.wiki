@@ -15,6 +15,14 @@ Step into the realm of Temporal Adventures, where the past becomes your playgrou
 ![architecture-diagram drawio](https://github.com/mstermigol/TemporalAdventures/assets/85334763/5b9556da-a9f0-4d98-8b4e-b5fffbe68d61)
 
 # Dependencies and communication
+## Between views and controllers
+
+![architecture-diagram-view-controller drawio](https://github.com/mstermigol/TemporalAdventures/assets/85334763/a491ac28-daee-4b1d-80ed-5fe3b3de208f)
+
+## Between controllers and models
+
+![architecture-diagram-controller-model drawio](https://github.com/mstermigol/TemporalAdventures/assets/85334763/86a32d05-3f70-41b5-a326-89fab3eb66c8)
+
 
 
 
