@@ -5,7 +5,7 @@ Create some tests for your Laravel application. You can learn how to do it [here
 
 
 ## Step 1: Set up the sqlite testing database
-Add the following snippet to your `./config/database.php` file under connections array:
+Add the following snippet to your `./config/database.php` file inside connections array:
 
 ```php
 ...
